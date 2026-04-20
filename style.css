@@ -1,0 +1,43 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    background-color: #f0f0f0;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    width: 400px;
+    text-align: center;
+}
+
+#hover-box {
+    margin: 20px auto;
+    padding: 20px;
+    background: #e0e0e0;
+    border: 2px dashed #999;
+    cursor: crosshair;
+}
+
+input, select {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+/* Subtask 4.7: Style for Focus */
+.highlight {
+    border: 2px solid #3498db;
+    background-color: #faffff;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
